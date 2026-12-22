@@ -23,5 +23,5 @@ A personal repository dedicated to practicing and mastering **Object-Oriented Pr
 ### Steps
 1. Clone the repository:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/ruanmelo2626-ops/java-oop-playground
    cd java-oop-playground
